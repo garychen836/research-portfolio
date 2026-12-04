@@ -25,7 +25,6 @@
   nav a{color:var(--ink-2);text-decoration:none;font-size:14px}
   nav a:hover{color:var(--accent)}
   header{padding:72px 0 40px}
-  .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
   h1{font-size:44px;line-height:1.15;margin:10px 0 16px;letter-spacing:-.02em}
   h1 span{color:var(--accent)}
   .lede{font-size:19px;color:var(--ink-2);max-width:760px}
@@ -114,7 +113,7 @@
 
 <nav><div class="wrap">
   <b>Gary Chen</b>
-  <a href="#fit">Fit</a>
+  <a href="#fit">Overview</a>
   <a href="#work">All work</a>
   <a href="#ai">AI tools</a>
   <a href="#research">Research</a>
@@ -123,9 +122,8 @@
 </div></nav>
 
 <header class="wrap">
-  <div class="eyebrow">Research Intern, AI Research Systems (AIRS) · Summer 2027</div>
-  <h1>I do research, and I build <span>AI tools that make research faster</span>.</h1>
-  <p class="lede">I'm Guanyu (Gary) Chen, an MBA student at Yale SOM (2028). I trained as a materials scientist, with papers in <em>PNAS</em> and <em>JACS</em>, and spent five years as a process engineer at Applied Materials and Micron. Now I run customer research and build AI agents with Claude Code. My favorite is <a href="#deptwin">Dep Twin</a>, an AI agent that plans experiments on a digital twin of a semiconductor tool, with a human approving every real run. This portfolio shows the full research process, from planning and recruiting to reporting and archiving, alongside the AI systems I've shipped.</p>
+  <h1>I study real problems and build <span>AI products that solve them</span>.</h1>
+  <p class="lede">I'm Guanyu (Gary) Chen, an MBA student at Yale SOM (2028). I trained as a materials scientist, with papers in <em>PNAS</em> and <em>JACS</em>, and spent five years as a process engineer at Applied Materials and Micron. Now I run customer research and build AI agents with Claude Code. My favorite is <a href="#deptwin">Dep Twin</a>, an AI agent that plans experiments on a digital twin of a semiconductor tool, with a human approving every real run. This portfolio collects the AI products I've built, my research case studies and my publications.</p>
   <div class="pub-chips">
     <a href="#science"><b>PNAS</b> 2019 · peer-reviewed paper</a>
     <a href="#science"><b>JACS</b> 2020 · co-first author</a>
@@ -135,16 +133,16 @@
 </header>
 
 <section id="fit"><div class="wrap">
-  <h2>How this maps to the role</h2>
-  <p class="sub">The four preferred qualifications in the posting, and where to find the evidence for each below.</p>
+  <h2>What I bring</h2>
+  <p class="sub">Four strengths, each with links to the work that shows it.</p>
   <div class="fit">
-    <div><span class="q">Building tools with AI (Claude Code)</span>
+    <div><span class="q">Building AI products</span>
       <p>Five AI products built with Claude Code, four of them live. Four have full case studies: <a href="#deptwin">Dep Twin</a>, an experiment-planning agent with a public demo; <a href="#mika">Mika MBA Companion</a>, a personal agent used by 100+ students; <a href="#compass">Yale Career Compass</a>, an open feed of 2,700+ jobs; and <a href="#salesdesk">Sales Desk</a>, which my company's sales team uses. <a href="#also-built">Mika Fab Academy</a> is summarized after them.</p></div>
-    <div><span class="q">The end-to-end research process</span>
+    <div><span class="q">End-to-end research</span>
       <p>The table in <a href="#work">All work</a> shows which projects cover each stage. <a href="#voltcart">VoltCart</a> shows planning through data collection in detail: hypotheses, a recruiting screener, the interview guide and pass/fail thresholds.</p></div>
-    <div><span class="q">Qualitative (and some quantitative) methods</span>
+    <div><span class="q">Qualitative and quantitative methods</span>
       <p>Interviews, field observation, retail audits and survey design (<a href="#painpoints">pain-point synthesis</a>, <a href="#market">market assessment</a>, <a href="#instrument">questionnaire</a>), plus DOE, SPC and price benchmarking from engineering.</p></div>
-    <div><span class="q">Data management, analysis &amp; sharing insights</span>
+    <div><span class="q">Data, analysis and communication</span>
       <p>Pipelines that merge 15+ sources into one schema, data-driven to-do cards and dashboards, and plain-language reports that say what was and wasn't verified.</p></div>
   </div>
 </div></section>
@@ -259,7 +257,7 @@
         <div class="stat"><b>93%</b><span>share of real outcomes that fell inside the agent's own 95% prediction interval, after calibration</span></div>
       </div>
       <p>I set the success criterion and the evaluation protocol <b>before looking at results</b>, and nothing was tuned afterwards. The report also says where it failed: on 6 of 20 tools the plain agent never reached the DOE's best result. The phase-2 goal of predicting how a hardware part swap changes the process missed its 0.3-point accuracy target, and the report says so.</p>
-      <div class="insight"><b>Why it matters for AIRS:</b> the questions are the same as for AI research tools. When should the AI act, and when should a person approve? How do you show uncertainty and sources so people can trust an output? And how do you evaluate the system honestly before anyone relies on it?</div>
+      <div class="insight"><b>Why it matters:</b> the same design questions come up in any AI product. When should the AI act, and when should a person approve? How do you show uncertainty and sources so people can trust an output? And how do you evaluate the system honestly before anyone relies on it?</div>
     </div>
   </div>
 
@@ -286,7 +284,7 @@
         <li><b>Instrumentation:</b> token use by purpose, a service log, and a plain-text morning report (visitors, what they did, tokens and dollars). It's my own research archive of how the tool is used.</li>
       </ul>
       <p><b>How it differs from Career Compass:</b> Mika is a personal agent for one cohort's whole MBA life. It knows each student's paths, courses and contacts, and it acts on their behalf (with their OK). Career Compass, below, is an open job feed for any student, built around where each listing comes from.</p>
-      <div class="insight"><b>What this shows for AIRS:</b> combining many messy sources into one view, keeping the person in control, and measuring use from day one. Research repositories need the same three things.</div>
+      <div class="insight"><b>What this shows:</b> combining many messy sources into one view, keeping the person in control, and measuring use from day one. Most data products need the same three things.</div>
     </div>
   </div>
 
@@ -313,7 +311,7 @@
         <li>A <b>40-attack red team</b> (hostile postings, prompt injection, privacy checks) runs offline on every push.</li>
       </ul>
       <p><b>How it differs from Mika:</b> Compass is open to any student, not just one MBA program, and it covers internships, co-ops and new-grad jobs only. It needs no account or profile. Its focus is trust: original postings, visa history and nothing invented.</p>
-      <div class="insight guard"><b>What this shows for AIRS:</b> an insight tool is only as good as the provenance of its data. Each answer here can be traced to a source, and the AI is kept to interpreting questions so it can't make results up.</div>
+      <div class="insight guard"><b>What this shows:</b> a data product is only as good as the provenance of its data. Each answer here can be traced to a source, and the AI is kept to interpreting questions so it can't make results up.</div>
     </div>
   </div>
 
