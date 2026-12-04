@@ -58,6 +58,17 @@
   .paper .links{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-weight:600;font-size:15px}
   .paper .links a{text-decoration:none}
   @media (max-width:760px){.papers{grid-template-columns:1fr}}
+  .timeline{list-style:none;padding:0;margin:8px 0 22px;border-left:2px solid var(--line)}
+  .timeline li{position:relative;padding:4px 0 10px 22px;color:var(--ink-2)}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:11px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--amber)}
+  .timeline li.now::before{background:var(--amber)}
+  .timeline li span{display:inline-block;min-width:84px;font-weight:600;color:var(--ink)}
+  .proj{display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:start;margin:18px 0 8px}
+  .proj figure{margin:0}
+  .proj img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;background:#fff}
+  .proj figcaption{font-size:12px;color:var(--ink-3);margin-top:6px}
+  .proj h4{margin-top:0}
+  @media (max-width:760px){.proj{grid-template-columns:1fr}.proj figure{max-width:320px}}
   .coverage-wrap{overflow-x:auto;margin-bottom:28px}
   .coverage{min-width:620px;font-size:14px}
   .coverage th,.coverage td{text-align:center;padding:9px 8px}
@@ -205,8 +216,8 @@
     </article>
     <article class="card" data-stages="">
       <span class="tag t-mixed">Business development</span>
-      <h3>Battery startup to customer pilots</h3>
-      <p>I worked between a U.S. battery startup and our factory to take its product from samples to production. The product is now in pilot testing with customers.</p>
+      <h3>Battery startup partnership</h3>
+      <p>Two projects with a U.S. battery startup: its first product went from samples to customer pilots in our factory, and a mobile energy-storage system is now in design.</p>
       <a class="more" href="#oem">Read the case →</a>
     </article>
     <article class="card" data-stages="collect analyze report">
@@ -412,19 +423,44 @@
       <span class="tag t-mixed" style="font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px">Business development</span>
       <dl>
         <dt>Role</dt><dd>Business development, battery and lighting manufacturer</dd>
-        <dt>When</dt><dd>2025–2026</dd>
+        <dt>When</dt><dd>Nov 2025 to present</dd>
         <dt>Customer</dt><dd>An early-stage U.S. battery startup</dd>
       </dl>
     </aside>
     <div>
-      <h3>Helping a battery startup go from samples to a product in customer pilots</h3>
-      <p>The startup had its own battery technology and needed a manufacturer to turn it into a product. I was the link between its engineers and our factory.</p>
-      <ul>
-        <li>Worked through the startup's requirements with our R&amp;D team and turned them into a product the factory could build, with a development plan, quotes and sample builds.</li>
-        <li>Coordinated samples and the first production batches across time zones, keeping both teams aligned on specifications, cost and schedule.</li>
-        <li>Prepared product materials the startup used with investors and early customers.</li>
-      </ul>
-      <p><b>Outcome:</b> the product is now in pilot testing with customers, built in our factory.</p>
+      <h3>Partnering with a battery startup: from samples to customer pilots</h3>
+      <p>The startup had its own battery technology and needed a manufacturer to turn it into products. I was the link between its engineers and our factory, and the partnership has grown from one product to two.</p>
+      <h4>Timeline</h4>
+      <ol class="timeline">
+        <li><span>Nov 2025</span>Requirements and development plan for the first product</li>
+        <li><span>Q1 2026</span>Development agreement and first samples</li>
+        <li><span>Apr 2026</span>Product specifications finalized</li>
+        <li><span>Aug 2026</span>First production order, followed by a repeat order in October</li>
+        <li><span>Nov 2026</span>Second project starts: design and samples of an energy-storage system</li>
+        <li class="now"><span>Dec 2026</span>The first product enters pilot testing with customers</li>
+      </ol>
+      <div class="proj">
+        <figure><img src="assets/factory-cell-testing.jpg" alt="Battery cells on test racks in the factory" loading="lazy"><figcaption>Cell testing and sorting at our factory</figcaption></figure>
+        <div>
+          <h4>Project 1: the startup's first battery product</h4>
+          <ul>
+            <li>Worked through the startup's requirements with our R&amp;D team and turned them into a product the factory could build, with a development plan, quotes and sample builds.</li>
+            <li>Coordinated samples and the first production batches across time zones, keeping both teams aligned on specifications, cost and schedule.</li>
+            <li>Prepared product materials the startup used with investors and early customers.</li>
+          </ul>
+          <p><b>Outcome:</b> the product is now in pilot testing with customers, built in our factory.</p>
+        </div>
+      </div>
+      <div class="proj">
+        <figure><img src="assets/energy-storage-cabinet.jpg" alt="Rendering of a mobile energy-storage cabinet" loading="lazy"><figcaption>A similar mobile energy-storage cabinet from our product line</figcaption></figure>
+        <div>
+          <h4>Project 2: a mobile energy-storage system</h4>
+          <ul>
+            <li>Built on the trust from the first product, the startup asked us to develop a larger system: a mobile energy-storage cabinet using its battery technology.</li>
+            <li>Scoped the system and set up the design and sample phase, which is now under way.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </div>
 
