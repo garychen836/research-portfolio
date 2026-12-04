@@ -116,7 +116,7 @@
   <a href="#fit">Overview</a>
   <a href="#work">All work</a>
   <a href="#ai">AI tools</a>
-  <a href="#research">Research</a>
+  <a href="#research">Startup &amp; commercial</a>
   <a href="#science">Publications</a>
   <a href="#contact">Contact</a>
 </div></nav>
@@ -155,6 +155,7 @@
     <thead><tr><th scope="col">Project</th><th scope="col">Plan</th><th scope="col">Recruit</th><th scope="col">Collect</th><th scope="col">Analyze</th><th scope="col">Report &amp; share</th><th scope="col">Archive &amp; reuse</th></tr></thead>
     <tbody>
       <tr><th scope="row"><a href="#deptwin">Dep Twin</a></th><td><span class=dot aria-label=yes>●</span></td><td></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td></tr>
+      <tr><th scope="row"><a href="#fab">Mika Fab Academy</a></th><td><span class=dot aria-label=yes>●</span></td><td></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td></td></tr>
       <tr><th scope="row"><a href="#mika">Mika MBA Companion</a></th><td></td><td></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td></tr>
       <tr><th scope="row"><a href="#compass">Yale Career Compass</a></th><td></td><td></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td></tr>
       <tr><th scope="row"><a href="#salesdesk">Sales Desk</a></th><td></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td><td><span class=dot aria-label=yes>●</span></td></tr>
@@ -172,6 +173,12 @@
       <h3>Dep Twin: a digital twin of a deposition tool</h3>
       <p>Swap in a new chamber part from a CAD file and the twin predicts the process result. A Bayesian-optimization agent also plans recipe experiments, so fewer real test runs are needed.</p>
       <a class="more" href="#deptwin">Read the case →</a>
+    </article>
+    <article class="card" data-stages="plan collect analyze report">
+      <span class="tag t-ai">AI tool · live</span>
+      <h3>Mika Fab Academy</h3>
+      <p>A walkable 3D digital twin of a chip fab: follow a wafer through the process flow, watch it run inside 14 tool types, and see each tool's structure in a see-through view.</p>
+      <a class="more" href="#fab">Read the case →</a>
     </article>
     <article class="card" data-stages="collect analyze report archive">
       <span class="tag t-ai">AI tool · live</span>
@@ -254,6 +261,33 @@
     </div>
   </div>
 
+  <div class="case" id="fab">
+    <aside>
+      <span class="tag t-ai" style="font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px">AI tool · live</span>
+      <dl>
+        <dt>Role</dt><dd>Researcher, designer and builder</dd>
+        <dt>When</dt><dd>Fall 2026</dd>
+        <dt>Live</dt><dd><a href="https://mika-fab-academy.onrender.com/?world=fab">mika-fab-academy.onrender.com</a></dd>
+        <dt>Stack</dt><dd>Browser 3D, Python back end, AI chat with spending caps, Claude Code</dd>
+      </dl>
+    </aside>
+    <div>
+      <h3>Mika Fab Academy: a walkable 3D digital twin of a chip fab</h3>
+      <h4>The problem</h4>
+      <p>This started from my five years in fabs and interviews with working-level engineers. Training new engineers depends on mentors and is <b>inconsistent and inefficient</b>: what someone learns depends on who they shadow. New engineers rarely get to see inside a tool, or to follow one wafer from start to finish.</p>
+      <h4>What I built</h4>
+      <ul>
+        <li><b>A 3D fab you can walk through.</b> Five bays and a tour hall, with a 3-minute guided tour with voice. It runs in a browser, including on phones, with no install or sign-up.</li>
+        <li><b>The wafer flow, end to end.</b> Follow your own lot of wafers through deposition, lithography, etch and metrology. A stocker crane and the overhead transport carry the wafer pod from tool to tool, the way a real fab moves them.</li>
+        <li><b>Watch a wafer run inside the tool.</b> For 14 tool types, from deposition, etch and lithography to ion implant, CMP and metrology, you see the wafer go through the process step by step.</li>
+        <li><b>See-through views of each tool.</b> A transparent view shows the tool's internal structure and parts. Each tool card explains what the tool does, what is checked afterwards and what can go wrong.</li>
+        <li><b>An AI coach that sticks to verified facts.</b> "Ask Mika" answers questions, and an AI question writer may only use audited facts. Code rejects any invented number or name, and every AI question shows its source.</li>
+        <li><b>Practice built in:</b> short troubleshooting cases, drills, and an SPC chart that works on your own data. Personalization stays in the browser, so nothing is sent anywhere.</li>
+      </ul>
+      <div class="insight guard"><b>Honesty built in:</b> the fab is fictional and simplified, all data is synthetic and labeled that way, and the project says plainly that no training effect has been measured yet. Measuring one is the next research step.</div>
+    </div>
+  </div>
+
   <div class="case" id="mika">
     <aside>
       <span class="tag t-ai" style="font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px">AI tool · live</span>
@@ -331,17 +365,11 @@
       <div class="insight guard"><b>Guardrails:</b> the AI chooses among options but never invents a number. Every price and amount comes from code and the price book, and a checker flags any amount in a draft email that doesn't match the quote. Nothing is sent automatically. Build reports separate what passed with real data from what passed only in a mock environment.</div>
     </div>
   </div>
-  <div class="also" id="also-built">
-    <h4>Also built</h4>
-    <ul>
-      <li id="fab"><b>Mika Fab Academy</b> (<a href="https://mika-fab-academy.onrender.com/?world=fab">live</a>): a 3D digital twin of a chip fab for training new engineers. I designed it after interviewing working-level engineers, and its AI quiz writer may only use audited facts.</li>
-    </ul>
-  </div>
 </div></section>
 
 <section id="research"><div class="wrap">
-  <h2>Research case studies</h2>
-  <p class="sub">Customer and market research from my work in industrial hardware and a climate startup I'm building through Yale's Tsai CITY. Client names are removed.</p>
+  <h2>Startup and commercial case studies</h2>
+  <p class="sub">VoltCart, the climate startup I'm building through Yale's Tsai CITY, and the customer and market work behind it, from my commercial role in industrial lighting and batteries. Client names are removed.</p>
 
   <div class="case" id="voltcart">
     <aside>
