@@ -304,7 +304,7 @@
       <dl>
         <dt>Role</dt><dd>Founder and sole developer</dd>
         <dt>When</dt><dd>Sept 2026 to present</dd>
-        <dt>Users</dt><dd>100+ Yale SOM students; the Career Development Office</dd>
+        <dt>Users</dt><dd>Yale SOM students (360 browsers and 22 accounts since launch); the Career Development Office</dd>
         <dt>Scope</dt><dd>Yale SOM MBA students: recruiting, events, coursework, case practice and networking in one place</dd>
         <dt>Stack</dt><dd>Python/FastAPI, Postgres, LLM via OpenRouter, Claude Code</dd>
       </dl>
@@ -318,8 +318,10 @@
         <li>A <b>data pipeline</b> that pulls public listings from 15+ sources into one schema: 700+ roles and 100+ events a week. It works offline from a snapshot, so anyone can rebuild it.</li>
         <li><b>Classification with code first and AI second.</b> Rules assign each role a job family. The few roles the rules can't place go to the model in a single batch, and the result is cached for everyone, so cost doesn't grow with the number of users.</li>
         <li><b>An assistant that proposes and lets the user decide.</b> Every change the agent suggests appears as a button with Undo. The agent never edits a student's data on its own.</li>
+        <li><b>A dashboard for the Career Development Office.</b> Staff see anonymous totals: which employers, roles and events students follow, where students are in their search, what they search for, and how accurate the office's own listings are. They can also ask questions in plain English. Counts under five are hidden, and the AI may only quote numbers the dashboard shows.</li>
         <li><b>Instrumentation:</b> token use by purpose, a service log, and a plain-text morning report (visitors, what they did, tokens and dollars). It's my own research archive of how the tool is used.</li>
       </ul>
+      <p><b>Usage so far:</b> since the September launch, 360 browsers have opened Mika, 22 students have created accounts, and 11 have added Mika's calendar feed to their own calendar app.</p>
       <p><b>How it differs from Career Compass:</b> Mika is a personal agent for one cohort's whole MBA life. It knows each student's paths, courses and contacts, and it acts on their behalf (with their OK). Career Compass, below, is an open job feed for any student, built around where each listing comes from.</p>
       <div class="insight"><b>Why it matters:</b> students on paths with no formal recruiting process get one place for roles, events and deadlines instead of checking 15+ sites, and the career office can see what students are actually looking for.</div>
     </div>
