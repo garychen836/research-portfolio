@@ -123,7 +123,7 @@
 
 <header class="wrap">
   <h1>I study real problems and build <span>AI products that solve them</span>.</h1>
-  <p class="lede">I'm Guanyu (Gary) Chen, an MBA student at Yale SOM (Class of 2028). Alongside my studies, I build and run several projects: two digital twins for semiconductor manufacturing (<a href="#deptwin">Dep Twin</a>, which plans experiments, and <a href="#fab">Mika Fab Academy</a>, which trains new engineers); AI products used by students and a sales team; and a climate startup now in customer discovery. Before business school, I trained as a materials scientist, with papers in <em>JACS</em> and <em>PNAS</em>, and spent five years as a process engineer at Applied Materials and Micron. This portfolio collects my AI products, research case studies and publications.</p>
+  <p class="lede">I'm Guanyu (Gary) Chen, an MBA student at Yale SOM (Class of 2028). Alongside my studies, I build and run several projects: two digital twins for semiconductor manufacturing (<a href="#deptwin">Dep Twin</a>, which predicts how new chamber hardware and recipes will perform, and <a href="#fab">Mika Fab Academy</a>, which trains new engineers); AI products used by students and a sales team; and a climate startup now in customer discovery. Before business school, I trained as a materials scientist, with papers in <em>JACS</em> and <em>PNAS</em>, and spent five years as a process engineer at Applied Materials and Micron. This portfolio collects my AI products, research case studies and publications.</p>
   <div class="pub-chips">
     <a href="#science"><b>JACS</b> 2020 · co-first author</a>
     <a href="#science"><b>PNAS</b> 2019 · peer-reviewed paper</a>
@@ -137,7 +137,7 @@
   <p class="sub">Four strengths, each with links to the work that shows it.</p>
   <div class="fit">
     <div><span class="q">Building AI products</span>
-      <p>Five AI products built with Claude Code, four of them live. Two are digital twins for semiconductor manufacturing: <a href="#deptwin">Dep Twin</a>, an experiment-planning agent with a public demo, and <a href="#fab">Mika Fab Academy</a>, a 3D fab for training engineers. The other three are in everyday use: <a href="#mika">Mika MBA Companion</a>, a personal agent used by 100+ students; <a href="#compass">Yale Career Compass</a>, an open feed of 2,700+ jobs; and <a href="#salesdesk">Sales Desk</a>, which my company's sales team uses.</p></div>
+      <p>Five AI products built with Claude Code, four of them live. Two are digital twins for semiconductor manufacturing: <a href="#deptwin">Dep Twin</a>, which predicts process results for new chamber hardware and plans experiments (public demo), and <a href="#fab">Mika Fab Academy</a>, a 3D fab for training engineers. The other three are in everyday use: <a href="#mika">Mika MBA Companion</a>, a personal agent used by 100+ students; <a href="#compass">Yale Career Compass</a>, an open feed of 2,700+ jobs; and <a href="#salesdesk">Sales Desk</a>, which my company's sales team uses.</p></div>
     <div><span class="q">End-to-end research</span>
       <p>The table in <a href="#work">All work</a> shows which projects cover each stage. <a href="#voltcart">VoltCart</a> shows planning through data collection in detail: hypotheses, a recruiting screener, the interview guide and pass/fail thresholds.</p></div>
     <div><span class="q">Qualitative and quantitative methods</span>
@@ -169,8 +169,8 @@
   <div class="grid">
     <article class="card featured" data-stages="plan collect analyze report archive">
       <span class="tag t-ai">Featured · AI tool · live demo</span>
-      <h3>Dep Twin: an AI agent that plans experiments</h3>
-      <p>A digital twin of an ALD deposition tool. A Bayesian-optimization agent proposes recipes and a human approves every real run. It matched the best result of an 81-run standard experiment design in a median of 18 runs.</p>
+      <h3>Dep Twin: a digital twin of a deposition tool</h3>
+      <p>Swap in a new chamber part from a CAD file and the twin predicts the process result. A Bayesian-optimization agent also plans recipe experiments, so fewer real test runs are needed.</p>
       <a class="more" href="#deptwin">Read the case →</a>
     </article>
     <article class="card" data-stages="collect analyze report archive">
@@ -239,25 +239,18 @@
       </dl>
     </aside>
     <div>
-      <h3>Dep Twin: an AI agent that plans experiments, with a human approving every real run</h3>
+      <h3>Dep Twin: predict how new hardware and recipes will perform, before building or running them</h3>
       <h4>The research question</h4>
-      <p>Developing a new recipe on a semiconductor deposition tool means running many expensive test wafers, and each real run costs time and money. At Applied Materials I used algorithmic design of experiments (DOE) to cut that cost. I wanted to know whether an AI agent working on a physics-based digital twin could <b>reach the same answer with far fewer real runs</b>, without losing the rigor and traceability that engineers need.</p>
+      <p>Developing new chamber hardware or a new recipe for a semiconductor deposition tool means building prototype parts and running many expensive test wafers. At Applied Materials I used algorithmic design of experiments (DOE) to cut that cost. I wanted to know whether a physics-based digital twin, together with AI, could <b>predict the result of a hardware or recipe change before anything is built or run</b>, while keeping the rigor and traceability that engineers need.</p>
       <h4>What I built</h4>
       <ul>
+        <li><b>Swap in new chamber hardware from a CAD file (the core feature).</b> Load a showerhead design as a STEP file, and the twin reads its hole layout, rebuilds the chamber in a 2D reactor model, and predicts the process result: film uniformity, growth rate and coverage, each with an uncertainty range. A physics-plus-machine-learning model learns how a part swap shifts the process, ranks candidate designs and suggests the next prototype to build.</li>
         <li>A <b>digital twin</b> of an atomic layer deposition (ALD) tool. Every physical parameter cites a public source (DOI and table or page), and any parameter without one is marked "to verify" for review. No employer data was used.</li>
         <li>A <b>Bayesian-optimization agent</b> that proposes the next recipe. A validator checks each proposal for units, safety interlocks, duplicates and confidential text. Every prediction comes with a mean, a standard deviation and a 95% interval.</li>
-        <li><b>Agents propose and humans approve.</b> Only a human with an approval token can run a proposal on the "real" tool, which is a hidden model the agent never sees. There is deliberately no approve tool in the MCP toolbox.</li>
         <li>An <b>MCP toolbox</b> so other AI agents can simulate, propose and explain, plus a web page with run history, a best-so-far plot, wafer maps and a what-if panel.</li>
         <li><b>Evaluation infrastructure:</b> a red-team suite, sanity checks before every deploy, an append-only record of every run (inputs, model version, seed, who approved it), and a lessons log.</li>
       </ul>
-      <h4>Results, tested on 20 hidden "real" tools</h4>
-      <div class="stat-row">
-        <div class="stat"><b>18 runs</b><span>median for the agent to reach the best result of an 81-run full-factorial DOE (success threshold: ≤ 27)</span></div>
-        <div class="stat"><b>4 runs</b><span>median for the twin-warm-started agent to match the best result of a 27-run central composite design</span></div>
-        <div class="stat"><b>93%</b><span>share of real outcomes that fell inside the agent's own 95% prediction interval, after calibration</span></div>
-      </div>
-      <p>I set the success criterion and the evaluation protocol <b>before looking at results</b>, and nothing was tuned afterwards. The report also says where it failed: on 6 of 20 tools the plain agent never reached the DOE's best result. The phase-2 goal of predicting how a hardware part swap changes the process missed its 0.3-point accuracy target, and the report says so.</p>
-      <div class="insight"><b>Why it matters:</b> the same design questions come up in any AI product. When should the AI act, and when should a person approve? How do you show uncertainty and sources so people can trust an output? And how do you evaluate the system honestly before anyone relies on it?</div>
+      <div class="insight"><b>Why it matters:</b> the same design questions come up in any AI product. How do you let people test a change before paying for it? How do you show uncertainty and sources so people can trust an output? And how do you evaluate the system honestly before anyone relies on it?</div>
     </div>
   </div>
 
